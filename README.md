@@ -44,6 +44,9 @@ The example reports the type name and layout along with each field's name, type,
 | [Implementation status](docs/IMPLEMENTATION_STATUS.md) | What is implemented, tested, proposed, or not implemented |
 | [Conformance record](docs/meta/conformance.md) | Explicit cross-layer conformance record |
 | [Versioning policy](docs/meta/versioning.md) | Independent layer versioning policy |
+| [schemas/](schemas/) | JSON Schemas for the authenticated envelope, CSG, OSG and RSP (`rr-*-0.1`) |
+| [conformance/](conformance/) | Golden vectors for the conformance crate |
+| [explorer/](explorer/) | Interactive research explorer (illustrative simulations, not a compiler integration); see its [README](explorer/README.md) |
 | [scripts/](scripts/) | Structure and corpus gates used in CI |
 
 ### Workspace crates
