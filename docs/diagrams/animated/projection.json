@@ -1,0 +1,14 @@
+{
+  "id": "workspace-crates",
+  "title": "Reflective Rust workspace crates",
+  "renderer": "dependencies",
+  "extractor": "cargo-dependencies",
+  "execution": {
+    "environment": [
+      "HOME",
+      "USERPROFILE",
+      "RUSTUP_HOME",
+      "CARGO_HOME"
+    ]
+  }
+}

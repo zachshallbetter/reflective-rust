@@ -35,6 +35,26 @@ Example source: [crates/reflective-rust-derive/examples/describe_type.rs](crates
 
 The example reports the type name and layout along with each field's name, type, optionality, access level, and available offset. These are runtime descriptor facts produced by the derive macro; they are **not** compiler-certified semantic reflection.
 
+## How the crates fit together
+
+The CLI and server are entry points. They depend on the same protocol and graph types the other crates use. Arrows point from a crate to its dependencies.
+
+[![Cargo workspace crates and their dependencies](docs/diagrams/workspace-crates/overview-dark.png)](docs/diagrams/workspace-crates/overview-dark.png)
+
+[Full crate names](#workspace-crates) · [Source revision and refresh command](docs/diagrams/workspace-crates/README.md) · [GitHub Next Projections](https://github.com/githubnext/projections).
+
+<details>
+<summary>See how the server joined the workspace</summary>
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="docs/diagrams/animated/still-dark.png">
+  <img alt="The server crate joins the workspace and depends on the agent and CSG crates." src="docs/diagrams/animated/change-dark.png">
+</picture>
+
+[Still image](docs/diagrams/animated/still-dark.png) · [Source and replay](docs/diagrams/animated/README.md).
+
+</details>
+
 ## What is here
 
 | Path | Role |

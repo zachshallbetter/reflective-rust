@@ -1,0 +1,1656 @@
+{
+  "after": {
+    "digest": "bc83d36556278ed704571796d1dc59cdf1c2aad08d95afd538172285d0d5f780",
+    "extraction": {
+      "entities": [
+        {
+          "confidence": "authoritative",
+          "data": {
+            "name": "itoa",
+            "source": "registry+https://github.com/rust-lang/crates.io-index",
+            "version": "1.0.18",
+            "workspaceMember": false
+          },
+          "id": "cargo:itoa:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1",
+          "kind": "package",
+          "label": "itoa"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "name": "memchr",
+            "source": "registry+https://github.com/rust-lang/crates.io-index",
+            "version": "2.8.3",
+            "workspaceMember": false
+          },
+          "id": "cargo:memchr:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@2",
+          "kind": "package",
+          "label": "memchr"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "name": "proc-macro2",
+            "source": "registry+https://github.com/rust-lang/crates.io-index",
+            "version": "1.0.107",
+            "workspaceMember": false
+          },
+          "id": "cargo:proc-macro2:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1",
+          "kind": "package",
+          "label": "proc-macro2"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "name": "quote",
+            "source": "registry+https://github.com/rust-lang/crates.io-index",
+            "version": "1.0.47",
+            "workspaceMember": false
+          },
+          "id": "cargo:quote:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1",
+          "kind": "package",
+          "label": "quote"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "name": "reflective-rust-agent",
+            "source": "local",
+            "version": "0.1.0",
+            "workspaceMember": true
+          },
+          "id": "cargo:reflective-rust-agent:local",
+          "kind": "package",
+          "label": "reflective-rust-agent"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "name": "reflective-rust-csg",
+            "source": "local",
+            "version": "0.1.0",
+            "workspaceMember": true
+          },
+          "id": "cargo:reflective-rust-csg:local",
+          "kind": "package",
+          "label": "reflective-rust-csg"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "name": "reflective-rust-derive",
+            "source": "local",
+            "version": "0.1.0",
+            "workspaceMember": true
+          },
+          "id": "cargo:reflective-rust-derive:local",
+          "kind": "package",
+          "label": "reflective-rust-derive"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "name": "reflective-rust-meta",
+            "source": "local",
+            "version": "0.1.0",
+            "workspaceMember": true
+          },
+          "id": "cargo:reflective-rust-meta:local",
+          "kind": "package",
+          "label": "reflective-rust-meta"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "name": "reflective-rust-server",
+            "source": "local",
+            "version": "0.1.0",
+            "workspaceMember": true
+          },
+          "id": "cargo:reflective-rust-server:local",
+          "kind": "package",
+          "label": "reflective-rust-server"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "name": "serde",
+            "source": "registry+https://github.com/rust-lang/crates.io-index",
+            "version": "1.0.229",
+            "workspaceMember": false
+          },
+          "id": "cargo:serde:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1",
+          "kind": "package",
+          "label": "serde"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "name": "serde_core",
+            "source": "registry+https://github.com/rust-lang/crates.io-index",
+            "version": "1.0.229",
+            "workspaceMember": false
+          },
+          "id": "cargo:serde_core:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1",
+          "kind": "package",
+          "label": "serde_core"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "name": "serde_derive",
+            "source": "registry+https://github.com/rust-lang/crates.io-index",
+            "version": "1.0.229",
+            "workspaceMember": false
+          },
+          "id": "cargo:serde_derive:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1",
+          "kind": "package",
+          "label": "serde_derive"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "name": "serde_json",
+            "source": "registry+https://github.com/rust-lang/crates.io-index",
+            "version": "1.0.151",
+            "workspaceMember": false
+          },
+          "id": "cargo:serde_json:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1",
+          "kind": "package",
+          "label": "serde_json"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "name": "syn",
+            "source": "registry+https://github.com/rust-lang/crates.io-index",
+            "version": "2.0.119",
+            "workspaceMember": false
+          },
+          "id": "cargo:syn:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@2",
+          "kind": "package",
+          "label": "syn"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "name": "syn",
+            "source": "registry+https://github.com/rust-lang/crates.io-index",
+            "version": "3.0.3",
+            "workspaceMember": false
+          },
+          "id": "cargo:syn:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@3",
+          "kind": "package",
+          "label": "syn"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "name": "unicode-ident",
+            "source": "registry+https://github.com/rust-lang/crates.io-index",
+            "version": "1.0.24",
+            "workspaceMember": false
+          },
+          "id": "cargo:unicode-ident:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1",
+          "kind": "package",
+          "label": "unicode-ident"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "name": "zmij",
+            "source": "registry+https://github.com/rust-lang/crates.io-index",
+            "version": "1.0.23",
+            "workspaceMember": false
+          },
+          "id": "cargo:zmij:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1",
+          "kind": "package",
+          "label": "zmij"
+        }
+      ],
+      "metadata": {
+        "effective": true,
+        "limitations": [
+          "Cargo resolve includes target-specific dependency conditions; it is not a single-target build graph."
+        ],
+        "source": "cargo metadata"
+      },
+      "presence": "present",
+      "protocolVersion": 0,
+      "relationships": [
+        {
+          "confidence": "authoritative",
+          "data": {
+            "kinds": [
+              {
+                "kind": "normal",
+                "target": null
+              }
+            ],
+            "name": "unicode_ident"
+          },
+          "from": "cargo:proc-macro2:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1",
+          "id": "depends-on:cargo%3Aproc-macro2%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%401:cargo%3Aunicode-ident%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%401:unicode_ident",
+          "kind": "depends-on",
+          "to": "cargo:unicode-ident:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "kinds": [
+              {
+                "kind": "normal",
+                "target": null
+              }
+            ],
+            "name": "proc_macro2"
+          },
+          "from": "cargo:quote:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1",
+          "id": "depends-on:cargo%3Aquote%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%401:cargo%3Aproc-macro2%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%401:proc_macro2",
+          "kind": "depends-on",
+          "to": "cargo:proc-macro2:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "kinds": [
+              {
+                "kind": "normal",
+                "target": null
+              }
+            ],
+            "name": "reflective_rust_csg"
+          },
+          "from": "cargo:reflective-rust-agent:local",
+          "id": "depends-on:cargo%3Areflective-rust-agent%3Alocal:cargo%3Areflective-rust-csg%3Alocal:reflective_rust_csg",
+          "kind": "depends-on",
+          "to": "cargo:reflective-rust-csg:local"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "kinds": [
+              {
+                "kind": "normal",
+                "target": null
+              }
+            ],
+            "name": "serde"
+          },
+          "from": "cargo:reflective-rust-agent:local",
+          "id": "depends-on:cargo%3Areflective-rust-agent%3Alocal:cargo%3Aserde%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%401:serde",
+          "kind": "depends-on",
+          "to": "cargo:serde:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "kinds": [
+              {
+                "kind": "normal",
+                "target": null
+              }
+            ],
+            "name": "serde_json"
+          },
+          "from": "cargo:reflective-rust-agent:local",
+          "id": "depends-on:cargo%3Areflective-rust-agent%3Alocal:cargo%3Aserde_json%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%401:serde_json",
+          "kind": "depends-on",
+          "to": "cargo:serde_json:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "kinds": [
+              {
+                "kind": "normal",
+                "target": null
+              }
+            ],
+            "name": "reflective_rust_meta"
+          },
+          "from": "cargo:reflective-rust-csg:local",
+          "id": "depends-on:cargo%3Areflective-rust-csg%3Alocal:cargo%3Areflective-rust-meta%3Alocal:reflective_rust_meta",
+          "kind": "depends-on",
+          "to": "cargo:reflective-rust-meta:local"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "kinds": [
+              {
+                "kind": "normal",
+                "target": null
+              }
+            ],
+            "name": "serde"
+          },
+          "from": "cargo:reflective-rust-csg:local",
+          "id": "depends-on:cargo%3Areflective-rust-csg%3Alocal:cargo%3Aserde%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%401:serde",
+          "kind": "depends-on",
+          "to": "cargo:serde:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "kinds": [
+              {
+                "kind": "normal",
+                "target": null
+              }
+            ],
+            "name": "serde_json"
+          },
+          "from": "cargo:reflective-rust-csg:local",
+          "id": "depends-on:cargo%3Areflective-rust-csg%3Alocal:cargo%3Aserde_json%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%401:serde_json",
+          "kind": "depends-on",
+          "to": "cargo:serde_json:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "kinds": [
+              {
+                "kind": "normal",
+                "target": null
+              }
+            ],
+            "name": "proc_macro2"
+          },
+          "from": "cargo:reflective-rust-derive:local",
+          "id": "depends-on:cargo%3Areflective-rust-derive%3Alocal:cargo%3Aproc-macro2%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%401:proc_macro2",
+          "kind": "depends-on",
+          "to": "cargo:proc-macro2:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "kinds": [
+              {
+                "kind": "normal",
+                "target": null
+              }
+            ],
+            "name": "quote"
+          },
+          "from": "cargo:reflective-rust-derive:local",
+          "id": "depends-on:cargo%3Areflective-rust-derive%3Alocal:cargo%3Aquote%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%401:quote",
+          "kind": "depends-on",
+          "to": "cargo:quote:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "kinds": [
+              {
+                "kind": "dev",
+                "target": null
+              }
+            ],
+            "name": "reflective_rust_meta"
+          },
+          "from": "cargo:reflective-rust-derive:local",
+          "id": "depends-on:cargo%3Areflective-rust-derive%3Alocal:cargo%3Areflective-rust-meta%3Alocal:reflective_rust_meta",
+          "kind": "depends-on",
+          "to": "cargo:reflective-rust-meta:local"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "kinds": [
+              {
+                "kind": "normal",
+                "target": null
+              }
+            ],
+            "name": "syn"
+          },
+          "from": "cargo:reflective-rust-derive:local",
+          "id": "depends-on:cargo%3Areflective-rust-derive%3Alocal:cargo%3Asyn%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%402:syn",
+          "kind": "depends-on",
+          "to": "cargo:syn:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@2"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "kinds": [
+              {
+                "kind": "normal",
+                "target": null
+              }
+            ],
+            "name": "reflective_rust_agent"
+          },
+          "from": "cargo:reflective-rust-server:local",
+          "id": "depends-on:cargo%3Areflective-rust-server%3Alocal:cargo%3Areflective-rust-agent%3Alocal:reflective_rust_agent",
+          "kind": "depends-on",
+          "to": "cargo:reflective-rust-agent:local"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "kinds": [
+              {
+                "kind": "normal",
+                "target": null
+              }
+            ],
+            "name": "reflective_rust_csg"
+          },
+          "from": "cargo:reflective-rust-server:local",
+          "id": "depends-on:cargo%3Areflective-rust-server%3Alocal:cargo%3Areflective-rust-csg%3Alocal:reflective_rust_csg",
+          "kind": "depends-on",
+          "to": "cargo:reflective-rust-csg:local"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "kinds": [
+              {
+                "kind": "normal",
+                "target": null
+              }
+            ],
+            "name": "serde"
+          },
+          "from": "cargo:reflective-rust-server:local",
+          "id": "depends-on:cargo%3Areflective-rust-server%3Alocal:cargo%3Aserde%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%401:serde",
+          "kind": "depends-on",
+          "to": "cargo:serde:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "kinds": [
+              {
+                "kind": "normal",
+                "target": null
+              }
+            ],
+            "name": "serde_json"
+          },
+          "from": "cargo:reflective-rust-server:local",
+          "id": "depends-on:cargo%3Areflective-rust-server%3Alocal:cargo%3Aserde_json%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%401:serde_json",
+          "kind": "depends-on",
+          "to": "cargo:serde_json:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "kinds": [
+              {
+                "kind": "normal",
+                "target": null
+              }
+            ],
+            "name": "serde_core"
+          },
+          "from": "cargo:serde:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1",
+          "id": "depends-on:cargo%3Aserde%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%401:cargo%3Aserde_core%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%401:serde_core",
+          "kind": "depends-on",
+          "to": "cargo:serde_core:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "kinds": [
+              {
+                "kind": "normal",
+                "target": null
+              }
+            ],
+            "name": "serde_derive"
+          },
+          "from": "cargo:serde:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1",
+          "id": "depends-on:cargo%3Aserde%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%401:cargo%3Aserde_derive%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%401:serde_derive",
+          "kind": "depends-on",
+          "to": "cargo:serde_derive:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "kinds": [
+              {
+                "kind": "normal",
+                "target": "cfg(any())"
+              }
+            ],
+            "name": "serde_derive"
+          },
+          "from": "cargo:serde_core:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1",
+          "id": "depends-on:cargo%3Aserde_core%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%401:cargo%3Aserde_derive%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%401:serde_derive",
+          "kind": "depends-on",
+          "to": "cargo:serde_derive:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "kinds": [
+              {
+                "kind": "normal",
+                "target": null
+              }
+            ],
+            "name": "proc_macro2"
+          },
+          "from": "cargo:serde_derive:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1",
+          "id": "depends-on:cargo%3Aserde_derive%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%401:cargo%3Aproc-macro2%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%401:proc_macro2",
+          "kind": "depends-on",
+          "to": "cargo:proc-macro2:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "kinds": [
+              {
+                "kind": "normal",
+                "target": null
+              }
+            ],
+            "name": "quote"
+          },
+          "from": "cargo:serde_derive:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1",
+          "id": "depends-on:cargo%3Aserde_derive%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%401:cargo%3Aquote%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%401:quote",
+          "kind": "depends-on",
+          "to": "cargo:quote:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "kinds": [
+              {
+                "kind": "normal",
+                "target": null
+              }
+            ],
+            "name": "syn"
+          },
+          "from": "cargo:serde_derive:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1",
+          "id": "depends-on:cargo%3Aserde_derive%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%401:cargo%3Asyn%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%403:syn",
+          "kind": "depends-on",
+          "to": "cargo:syn:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@3"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "kinds": [
+              {
+                "kind": "normal",
+                "target": null
+              }
+            ],
+            "name": "itoa"
+          },
+          "from": "cargo:serde_json:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1",
+          "id": "depends-on:cargo%3Aserde_json%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%401:cargo%3Aitoa%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%401:itoa",
+          "kind": "depends-on",
+          "to": "cargo:itoa:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "kinds": [
+              {
+                "kind": "normal",
+                "target": null
+              }
+            ],
+            "name": "memchr"
+          },
+          "from": "cargo:serde_json:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1",
+          "id": "depends-on:cargo%3Aserde_json%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%401:cargo%3Amemchr%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%402:memchr",
+          "kind": "depends-on",
+          "to": "cargo:memchr:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@2"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "kinds": [
+              {
+                "kind": "normal",
+                "target": "cfg(any())"
+              }
+            ],
+            "name": "serde"
+          },
+          "from": "cargo:serde_json:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1",
+          "id": "depends-on:cargo%3Aserde_json%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%401:cargo%3Aserde%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%401:serde",
+          "kind": "depends-on",
+          "to": "cargo:serde:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "kinds": [
+              {
+                "kind": "normal",
+                "target": null
+              }
+            ],
+            "name": "serde_core"
+          },
+          "from": "cargo:serde_json:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1",
+          "id": "depends-on:cargo%3Aserde_json%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%401:cargo%3Aserde_core%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%401:serde_core",
+          "kind": "depends-on",
+          "to": "cargo:serde_core:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "kinds": [
+              {
+                "kind": "normal",
+                "target": null
+              }
+            ],
+            "name": "zmij"
+          },
+          "from": "cargo:serde_json:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1",
+          "id": "depends-on:cargo%3Aserde_json%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%401:cargo%3Azmij%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%401:zmij",
+          "kind": "depends-on",
+          "to": "cargo:zmij:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "kinds": [
+              {
+                "kind": "normal",
+                "target": null
+              }
+            ],
+            "name": "proc_macro2"
+          },
+          "from": "cargo:syn:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@2",
+          "id": "depends-on:cargo%3Asyn%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%402:cargo%3Aproc-macro2%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%401:proc_macro2",
+          "kind": "depends-on",
+          "to": "cargo:proc-macro2:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "kinds": [
+              {
+                "kind": "normal",
+                "target": null
+              }
+            ],
+            "name": "quote"
+          },
+          "from": "cargo:syn:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@2",
+          "id": "depends-on:cargo%3Asyn%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%402:cargo%3Aquote%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%401:quote",
+          "kind": "depends-on",
+          "to": "cargo:quote:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "kinds": [
+              {
+                "kind": "normal",
+                "target": null
+              }
+            ],
+            "name": "unicode_ident"
+          },
+          "from": "cargo:syn:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@2",
+          "id": "depends-on:cargo%3Asyn%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%402:cargo%3Aunicode-ident%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%401:unicode_ident",
+          "kind": "depends-on",
+          "to": "cargo:unicode-ident:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "kinds": [
+              {
+                "kind": "normal",
+                "target": null
+              }
+            ],
+            "name": "proc_macro2"
+          },
+          "from": "cargo:syn:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@3",
+          "id": "depends-on:cargo%3Asyn%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%403:cargo%3Aproc-macro2%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%401:proc_macro2",
+          "kind": "depends-on",
+          "to": "cargo:proc-macro2:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "kinds": [
+              {
+                "kind": "normal",
+                "target": null
+              }
+            ],
+            "name": "quote"
+          },
+          "from": "cargo:syn:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@3",
+          "id": "depends-on:cargo%3Asyn%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%403:cargo%3Aquote%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%401:quote",
+          "kind": "depends-on",
+          "to": "cargo:quote:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "kinds": [
+              {
+                "kind": "normal",
+                "target": null
+              }
+            ],
+            "name": "unicode_ident"
+          },
+          "from": "cargo:syn:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@3",
+          "id": "depends-on:cargo%3Asyn%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%403:cargo%3Aunicode-ident%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%401:unicode_ident",
+          "kind": "depends-on",
+          "to": "cargo:unicode-ident:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1"
+        }
+      ],
+      "schema": "graph/v0"
+    },
+    "format": "projections.extraction",
+    "projection": {
+      "id": "workspace-crates",
+      "renderer": "dependencies",
+      "title": "Reflective Rust workspace crates"
+    },
+    "provenance": {
+      "configuration": {
+        "declared": [],
+        "files": []
+      },
+      "definition": {
+        "execution": {
+          "environment": [
+            "HOME",
+            "USERPROFILE",
+            "RUSTUP_HOME",
+            "CARGO_HOME"
+          ]
+        },
+        "extractor": "cargo-dependencies",
+        "id": "workspace-crates",
+        "renderer": "dependencies",
+        "title": "Reflective Rust workspace crates"
+      },
+      "definitionDigest": "sha256:f3b54f8da4043e4afb098da52e4a00b24fc55f2512e93e5d769125066df57f28",
+      "execution": {
+        "at": "2026-12-12T05:40:46Z",
+        "determinism": "environmental",
+        "environment": "sha256:5bdf40c8f19782148f18f219d661e0350cea77b36cf04ed5a6348c1838682421",
+        "fidelity": "approximate",
+        "source": "local-materialized",
+        "strategy": "fresh",
+        "tree": "946c805c91585fa9f1dd836f2ca92b241a1cf9af"
+      },
+      "extractor": {
+        "id": "cargo-dependencies",
+        "release": "0.5.0",
+        "version": "2"
+      },
+      "limitations": [
+        "Local execution is not a sandbox; network and reproducibility declarations are descriptive, not enforcement.",
+        "External toolchains are not installed or pinned automatically.",
+        "Historical input is materialized from immutable raw Git blobs without checkout filters.",
+        "Approximate: dependencies were borrowed from the working tree, whose lockfiles differ from this commit's (Cargo.lock, crates/reflective-rust-derive/Cargo.lock, crates/reflective-rust-meta/Cargo.lock). Declare prepare steps in .github/projections/environment.json so a workspace installs this commit's own."
+      ],
+      "reproducibility": "local",
+      "revision": {
+        "commit": "97dbd644580624e158bb900f230d1fb83b39d428",
+        "dirty": false,
+        "kind": "commit",
+        "ref": "97dbd644580624e158bb900f230d1fb83b39d428"
+      },
+      "toolchain": {
+        "projections": "0.5.0"
+      }
+    },
+    "version": 0
+  },
+  "attribution": {
+    "differences": [],
+    "status": "same",
+    "unrecorded": []
+  },
+  "before": {
+    "digest": "49caf6abe23b8f6730462c847a6e0a7f6d21c3ed25294d4b1ec3063dfd9f77ca",
+    "extraction": {
+      "entities": [
+        {
+          "confidence": "authoritative",
+          "data": {
+            "name": "itoa",
+            "source": "registry+https://github.com/rust-lang/crates.io-index",
+            "version": "1.0.18",
+            "workspaceMember": false
+          },
+          "id": "cargo:itoa:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1",
+          "kind": "package",
+          "label": "itoa"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "name": "memchr",
+            "source": "registry+https://github.com/rust-lang/crates.io-index",
+            "version": "2.8.3",
+            "workspaceMember": false
+          },
+          "id": "cargo:memchr:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@2",
+          "kind": "package",
+          "label": "memchr"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "name": "proc-macro2",
+            "source": "registry+https://github.com/rust-lang/crates.io-index",
+            "version": "1.0.107",
+            "workspaceMember": false
+          },
+          "id": "cargo:proc-macro2:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1",
+          "kind": "package",
+          "label": "proc-macro2"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "name": "quote",
+            "source": "registry+https://github.com/rust-lang/crates.io-index",
+            "version": "1.0.47",
+            "workspaceMember": false
+          },
+          "id": "cargo:quote:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1",
+          "kind": "package",
+          "label": "quote"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "name": "reflective-rust-agent",
+            "source": "local",
+            "version": "0.1.0",
+            "workspaceMember": true
+          },
+          "id": "cargo:reflective-rust-agent:local",
+          "kind": "package",
+          "label": "reflective-rust-agent"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "name": "reflective-rust-csg",
+            "source": "local",
+            "version": "0.1.0",
+            "workspaceMember": true
+          },
+          "id": "cargo:reflective-rust-csg:local",
+          "kind": "package",
+          "label": "reflective-rust-csg"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "name": "reflective-rust-derive",
+            "source": "local",
+            "version": "0.1.0",
+            "workspaceMember": true
+          },
+          "id": "cargo:reflective-rust-derive:local",
+          "kind": "package",
+          "label": "reflective-rust-derive"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "name": "reflective-rust-meta",
+            "source": "local",
+            "version": "0.1.0",
+            "workspaceMember": true
+          },
+          "id": "cargo:reflective-rust-meta:local",
+          "kind": "package",
+          "label": "reflective-rust-meta"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "name": "serde",
+            "source": "registry+https://github.com/rust-lang/crates.io-index",
+            "version": "1.0.229",
+            "workspaceMember": false
+          },
+          "id": "cargo:serde:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1",
+          "kind": "package",
+          "label": "serde"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "name": "serde_core",
+            "source": "registry+https://github.com/rust-lang/crates.io-index",
+            "version": "1.0.229",
+            "workspaceMember": false
+          },
+          "id": "cargo:serde_core:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1",
+          "kind": "package",
+          "label": "serde_core"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "name": "serde_derive",
+            "source": "registry+https://github.com/rust-lang/crates.io-index",
+            "version": "1.0.229",
+            "workspaceMember": false
+          },
+          "id": "cargo:serde_derive:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1",
+          "kind": "package",
+          "label": "serde_derive"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "name": "serde_json",
+            "source": "registry+https://github.com/rust-lang/crates.io-index",
+            "version": "1.0.151",
+            "workspaceMember": false
+          },
+          "id": "cargo:serde_json:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1",
+          "kind": "package",
+          "label": "serde_json"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "name": "syn",
+            "source": "registry+https://github.com/rust-lang/crates.io-index",
+            "version": "2.0.119",
+            "workspaceMember": false
+          },
+          "id": "cargo:syn:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@2",
+          "kind": "package",
+          "label": "syn"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "name": "syn",
+            "source": "registry+https://github.com/rust-lang/crates.io-index",
+            "version": "3.0.3",
+            "workspaceMember": false
+          },
+          "id": "cargo:syn:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@3",
+          "kind": "package",
+          "label": "syn"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "name": "unicode-ident",
+            "source": "registry+https://github.com/rust-lang/crates.io-index",
+            "version": "1.0.24",
+            "workspaceMember": false
+          },
+          "id": "cargo:unicode-ident:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1",
+          "kind": "package",
+          "label": "unicode-ident"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "name": "zmij",
+            "source": "registry+https://github.com/rust-lang/crates.io-index",
+            "version": "1.0.23",
+            "workspaceMember": false
+          },
+          "id": "cargo:zmij:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1",
+          "kind": "package",
+          "label": "zmij"
+        }
+      ],
+      "metadata": {
+        "effective": true,
+        "limitations": [
+          "Cargo resolve includes target-specific dependency conditions; it is not a single-target build graph."
+        ],
+        "source": "cargo metadata"
+      },
+      "presence": "present",
+      "protocolVersion": 0,
+      "relationships": [
+        {
+          "confidence": "authoritative",
+          "data": {
+            "kinds": [
+              {
+                "kind": "normal",
+                "target": null
+              }
+            ],
+            "name": "unicode_ident"
+          },
+          "from": "cargo:proc-macro2:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1",
+          "id": "depends-on:cargo%3Aproc-macro2%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%401:cargo%3Aunicode-ident%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%401:unicode_ident",
+          "kind": "depends-on",
+          "to": "cargo:unicode-ident:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "kinds": [
+              {
+                "kind": "normal",
+                "target": null
+              }
+            ],
+            "name": "proc_macro2"
+          },
+          "from": "cargo:quote:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1",
+          "id": "depends-on:cargo%3Aquote%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%401:cargo%3Aproc-macro2%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%401:proc_macro2",
+          "kind": "depends-on",
+          "to": "cargo:proc-macro2:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "kinds": [
+              {
+                "kind": "normal",
+                "target": null
+              }
+            ],
+            "name": "reflective_rust_csg"
+          },
+          "from": "cargo:reflective-rust-agent:local",
+          "id": "depends-on:cargo%3Areflective-rust-agent%3Alocal:cargo%3Areflective-rust-csg%3Alocal:reflective_rust_csg",
+          "kind": "depends-on",
+          "to": "cargo:reflective-rust-csg:local"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "kinds": [
+              {
+                "kind": "normal",
+                "target": null
+              }
+            ],
+            "name": "serde"
+          },
+          "from": "cargo:reflective-rust-agent:local",
+          "id": "depends-on:cargo%3Areflective-rust-agent%3Alocal:cargo%3Aserde%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%401:serde",
+          "kind": "depends-on",
+          "to": "cargo:serde:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "kinds": [
+              {
+                "kind": "normal",
+                "target": null
+              }
+            ],
+            "name": "serde_json"
+          },
+          "from": "cargo:reflective-rust-agent:local",
+          "id": "depends-on:cargo%3Areflective-rust-agent%3Alocal:cargo%3Aserde_json%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%401:serde_json",
+          "kind": "depends-on",
+          "to": "cargo:serde_json:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "kinds": [
+              {
+                "kind": "normal",
+                "target": null
+              }
+            ],
+            "name": "reflective_rust_meta"
+          },
+          "from": "cargo:reflective-rust-csg:local",
+          "id": "depends-on:cargo%3Areflective-rust-csg%3Alocal:cargo%3Areflective-rust-meta%3Alocal:reflective_rust_meta",
+          "kind": "depends-on",
+          "to": "cargo:reflective-rust-meta:local"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "kinds": [
+              {
+                "kind": "normal",
+                "target": null
+              }
+            ],
+            "name": "serde"
+          },
+          "from": "cargo:reflective-rust-csg:local",
+          "id": "depends-on:cargo%3Areflective-rust-csg%3Alocal:cargo%3Aserde%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%401:serde",
+          "kind": "depends-on",
+          "to": "cargo:serde:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "kinds": [
+              {
+                "kind": "normal",
+                "target": null
+              }
+            ],
+            "name": "serde_json"
+          },
+          "from": "cargo:reflective-rust-csg:local",
+          "id": "depends-on:cargo%3Areflective-rust-csg%3Alocal:cargo%3Aserde_json%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%401:serde_json",
+          "kind": "depends-on",
+          "to": "cargo:serde_json:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "kinds": [
+              {
+                "kind": "normal",
+                "target": null
+              }
+            ],
+            "name": "proc_macro2"
+          },
+          "from": "cargo:reflective-rust-derive:local",
+          "id": "depends-on:cargo%3Areflective-rust-derive%3Alocal:cargo%3Aproc-macro2%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%401:proc_macro2",
+          "kind": "depends-on",
+          "to": "cargo:proc-macro2:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "kinds": [
+              {
+                "kind": "normal",
+                "target": null
+              }
+            ],
+            "name": "quote"
+          },
+          "from": "cargo:reflective-rust-derive:local",
+          "id": "depends-on:cargo%3Areflective-rust-derive%3Alocal:cargo%3Aquote%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%401:quote",
+          "kind": "depends-on",
+          "to": "cargo:quote:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "kinds": [
+              {
+                "kind": "dev",
+                "target": null
+              }
+            ],
+            "name": "reflective_rust_meta"
+          },
+          "from": "cargo:reflective-rust-derive:local",
+          "id": "depends-on:cargo%3Areflective-rust-derive%3Alocal:cargo%3Areflective-rust-meta%3Alocal:reflective_rust_meta",
+          "kind": "depends-on",
+          "to": "cargo:reflective-rust-meta:local"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "kinds": [
+              {
+                "kind": "normal",
+                "target": null
+              }
+            ],
+            "name": "syn"
+          },
+          "from": "cargo:reflective-rust-derive:local",
+          "id": "depends-on:cargo%3Areflective-rust-derive%3Alocal:cargo%3Asyn%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%402:syn",
+          "kind": "depends-on",
+          "to": "cargo:syn:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@2"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "kinds": [
+              {
+                "kind": "normal",
+                "target": null
+              }
+            ],
+            "name": "serde_core"
+          },
+          "from": "cargo:serde:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1",
+          "id": "depends-on:cargo%3Aserde%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%401:cargo%3Aserde_core%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%401:serde_core",
+          "kind": "depends-on",
+          "to": "cargo:serde_core:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "kinds": [
+              {
+                "kind": "normal",
+                "target": null
+              }
+            ],
+            "name": "serde_derive"
+          },
+          "from": "cargo:serde:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1",
+          "id": "depends-on:cargo%3Aserde%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%401:cargo%3Aserde_derive%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%401:serde_derive",
+          "kind": "depends-on",
+          "to": "cargo:serde_derive:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "kinds": [
+              {
+                "kind": "normal",
+                "target": "cfg(any())"
+              }
+            ],
+            "name": "serde_derive"
+          },
+          "from": "cargo:serde_core:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1",
+          "id": "depends-on:cargo%3Aserde_core%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%401:cargo%3Aserde_derive%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%401:serde_derive",
+          "kind": "depends-on",
+          "to": "cargo:serde_derive:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "kinds": [
+              {
+                "kind": "normal",
+                "target": null
+              }
+            ],
+            "name": "proc_macro2"
+          },
+          "from": "cargo:serde_derive:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1",
+          "id": "depends-on:cargo%3Aserde_derive%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%401:cargo%3Aproc-macro2%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%401:proc_macro2",
+          "kind": "depends-on",
+          "to": "cargo:proc-macro2:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "kinds": [
+              {
+                "kind": "normal",
+                "target": null
+              }
+            ],
+            "name": "quote"
+          },
+          "from": "cargo:serde_derive:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1",
+          "id": "depends-on:cargo%3Aserde_derive%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%401:cargo%3Aquote%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%401:quote",
+          "kind": "depends-on",
+          "to": "cargo:quote:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "kinds": [
+              {
+                "kind": "normal",
+                "target": null
+              }
+            ],
+            "name": "syn"
+          },
+          "from": "cargo:serde_derive:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1",
+          "id": "depends-on:cargo%3Aserde_derive%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%401:cargo%3Asyn%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%403:syn",
+          "kind": "depends-on",
+          "to": "cargo:syn:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@3"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "kinds": [
+              {
+                "kind": "normal",
+                "target": null
+              }
+            ],
+            "name": "itoa"
+          },
+          "from": "cargo:serde_json:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1",
+          "id": "depends-on:cargo%3Aserde_json%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%401:cargo%3Aitoa%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%401:itoa",
+          "kind": "depends-on",
+          "to": "cargo:itoa:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "kinds": [
+              {
+                "kind": "normal",
+                "target": null
+              }
+            ],
+            "name": "memchr"
+          },
+          "from": "cargo:serde_json:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1",
+          "id": "depends-on:cargo%3Aserde_json%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%401:cargo%3Amemchr%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%402:memchr",
+          "kind": "depends-on",
+          "to": "cargo:memchr:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@2"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "kinds": [
+              {
+                "kind": "normal",
+                "target": "cfg(any())"
+              }
+            ],
+            "name": "serde"
+          },
+          "from": "cargo:serde_json:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1",
+          "id": "depends-on:cargo%3Aserde_json%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%401:cargo%3Aserde%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%401:serde",
+          "kind": "depends-on",
+          "to": "cargo:serde:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "kinds": [
+              {
+                "kind": "normal",
+                "target": null
+              }
+            ],
+            "name": "serde_core"
+          },
+          "from": "cargo:serde_json:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1",
+          "id": "depends-on:cargo%3Aserde_json%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%401:cargo%3Aserde_core%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%401:serde_core",
+          "kind": "depends-on",
+          "to": "cargo:serde_core:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "kinds": [
+              {
+                "kind": "normal",
+                "target": null
+              }
+            ],
+            "name": "zmij"
+          },
+          "from": "cargo:serde_json:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1",
+          "id": "depends-on:cargo%3Aserde_json%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%401:cargo%3Azmij%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%401:zmij",
+          "kind": "depends-on",
+          "to": "cargo:zmij:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "kinds": [
+              {
+                "kind": "normal",
+                "target": null
+              }
+            ],
+            "name": "proc_macro2"
+          },
+          "from": "cargo:syn:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@2",
+          "id": "depends-on:cargo%3Asyn%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%402:cargo%3Aproc-macro2%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%401:proc_macro2",
+          "kind": "depends-on",
+          "to": "cargo:proc-macro2:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "kinds": [
+              {
+                "kind": "normal",
+                "target": null
+              }
+            ],
+            "name": "quote"
+          },
+          "from": "cargo:syn:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@2",
+          "id": "depends-on:cargo%3Asyn%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%402:cargo%3Aquote%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%401:quote",
+          "kind": "depends-on",
+          "to": "cargo:quote:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "kinds": [
+              {
+                "kind": "normal",
+                "target": null
+              }
+            ],
+            "name": "unicode_ident"
+          },
+          "from": "cargo:syn:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@2",
+          "id": "depends-on:cargo%3Asyn%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%402:cargo%3Aunicode-ident%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%401:unicode_ident",
+          "kind": "depends-on",
+          "to": "cargo:unicode-ident:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "kinds": [
+              {
+                "kind": "normal",
+                "target": null
+              }
+            ],
+            "name": "proc_macro2"
+          },
+          "from": "cargo:syn:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@3",
+          "id": "depends-on:cargo%3Asyn%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%403:cargo%3Aproc-macro2%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%401:proc_macro2",
+          "kind": "depends-on",
+          "to": "cargo:proc-macro2:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "kinds": [
+              {
+                "kind": "normal",
+                "target": null
+              }
+            ],
+            "name": "quote"
+          },
+          "from": "cargo:syn:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@3",
+          "id": "depends-on:cargo%3Asyn%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%403:cargo%3Aquote%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%401:quote",
+          "kind": "depends-on",
+          "to": "cargo:quote:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1"
+        },
+        {
+          "confidence": "authoritative",
+          "data": {
+            "kinds": [
+              {
+                "kind": "normal",
+                "target": null
+              }
+            ],
+            "name": "unicode_ident"
+          },
+          "from": "cargo:syn:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@3",
+          "id": "depends-on:cargo%3Asyn%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%403:cargo%3Aunicode-ident%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%401:unicode_ident",
+          "kind": "depends-on",
+          "to": "cargo:unicode-ident:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1"
+        }
+      ],
+      "schema": "graph/v0"
+    },
+    "format": "projections.extraction",
+    "projection": {
+      "id": "workspace-crates",
+      "renderer": "dependencies",
+      "title": "Reflective Rust workspace crates"
+    },
+    "provenance": {
+      "configuration": {
+        "declared": [],
+        "files": []
+      },
+      "definition": {
+        "execution": {
+          "environment": [
+            "HOME",
+            "USERPROFILE",
+            "RUSTUP_HOME",
+            "CARGO_HOME"
+          ]
+        },
+        "extractor": "cargo-dependencies",
+        "id": "workspace-crates",
+        "renderer": "dependencies",
+        "title": "Reflective Rust workspace crates"
+      },
+      "definitionDigest": "sha256:f3b54f8da4043e4afb098da52e4a00b24fc55f2512e93e5d769125066df57f28",
+      "execution": {
+        "at": "2026-12-12T05:40:46Z",
+        "determinism": "environmental",
+        "environment": "sha256:5bdf40c8f19782148f18f219d661e0350cea77b36cf04ed5a6348c1838682421",
+        "fidelity": "approximate",
+        "source": "local-materialized",
+        "strategy": "fresh",
+        "tree": "25b7ea63ad087008e414b4fafaf7c932eb1d6bf6"
+      },
+      "extractor": {
+        "id": "cargo-dependencies",
+        "release": "0.5.0",
+        "version": "2"
+      },
+      "limitations": [
+        "Local execution is not a sandbox; network and reproducibility declarations are descriptive, not enforcement.",
+        "External toolchains are not installed or pinned automatically.",
+        "Historical input is materialized from immutable raw Git blobs without checkout filters.",
+        "Approximate: dependencies were borrowed from the working tree, whose lockfiles differ from this commit's (Cargo.lock, crates/reflective-rust-derive/Cargo.lock, crates/reflective-rust-meta/Cargo.lock). Declare prepare steps in .github/projections/environment.json so a workspace installs this commit's own."
+      ],
+      "reproducibility": "local",
+      "revision": {
+        "commit": "557ad31b6c38bbed0e85648d2ce9915375c22663",
+        "dirty": false,
+        "kind": "commit",
+        "ref": "557ad31b6c38bbed0e85648d2ce9915375c22663"
+      },
+      "toolchain": {
+        "projections": "0.5.0"
+      }
+    },
+    "version": 0
+  },
+  "comparator": {
+    "digest": "sha256:5730233fafc52ccbbc338b4fe93a4c3068cfd002f03d12593ea65b8282120636",
+    "id": "default"
+  },
+  "comparison": {
+    "changes": [
+      {
+        "after": [
+          "cargo:reflective-rust-server:local"
+        ],
+        "before": [],
+        "collection": "entities",
+        "correspondence": "none",
+        "id": "cargo:reflective-rust-server:local",
+        "status": "added"
+      },
+      {
+        "after": [
+          "depends-on:cargo%3Areflective-rust-server%3Alocal:cargo%3Areflective-rust-agent%3Alocal:reflective_rust_agent"
+        ],
+        "before": [],
+        "collection": "relationships",
+        "context": {
+          "after": [
+            "cargo:reflective-rust-agent:local",
+            "cargo:reflective-rust-server:local"
+          ],
+          "before": []
+        },
+        "correspondence": "none",
+        "id": "depends-on:cargo%3Areflective-rust-server%3Alocal:cargo%3Areflective-rust-agent%3Alocal:reflective_rust_agent",
+        "status": "added"
+      },
+      {
+        "after": [
+          "depends-on:cargo%3Areflective-rust-server%3Alocal:cargo%3Areflective-rust-csg%3Alocal:reflective_rust_csg"
+        ],
+        "before": [],
+        "collection": "relationships",
+        "context": {
+          "after": [
+            "cargo:reflective-rust-csg:local",
+            "cargo:reflective-rust-server:local"
+          ],
+          "before": []
+        },
+        "correspondence": "none",
+        "id": "depends-on:cargo%3Areflective-rust-server%3Alocal:cargo%3Areflective-rust-csg%3Alocal:reflective_rust_csg",
+        "status": "added"
+      },
+      {
+        "after": [
+          "depends-on:cargo%3Areflective-rust-server%3Alocal:cargo%3Aserde%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%401:serde"
+        ],
+        "before": [],
+        "collection": "relationships",
+        "context": {
+          "after": [
+            "cargo:reflective-rust-server:local",
+            "cargo:serde:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1"
+          ],
+          "before": []
+        },
+        "correspondence": "none",
+        "id": "depends-on:cargo%3Areflective-rust-server%3Alocal:cargo%3Aserde%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%401:serde",
+        "status": "added"
+      },
+      {
+        "after": [
+          "depends-on:cargo%3Areflective-rust-server%3Alocal:cargo%3Aserde_json%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%401:serde_json"
+        ],
+        "before": [],
+        "collection": "relationships",
+        "context": {
+          "after": [
+            "cargo:reflective-rust-server:local",
+            "cargo:serde_json:registry%2Bhttps%3A%2F%2Fgithub.com%2Frust-lang%2Fcrates.io-index@1"
+          ],
+          "before": []
+        },
+        "correspondence": "none",
+        "id": "depends-on:cargo%3Areflective-rust-server%3Alocal:cargo%3Aserde_json%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%401:serde_json",
+        "status": "added"
+      }
+    ],
+    "order": {
+      "reverse": "mirror"
+    },
+    "protocolVersion": 0,
+    "steps": [
+      {
+        "changes": [
+          "cargo:reflective-rust-server:local",
+          "depends-on:cargo%3Areflective-rust-server%3Alocal:cargo%3Areflective-rust-agent%3Alocal:reflective_rust_agent",
+          "depends-on:cargo%3Areflective-rust-server%3Alocal:cargo%3Areflective-rust-csg%3Alocal:reflective_rust_csg",
+          "depends-on:cargo%3Areflective-rust-server%3Alocal:cargo%3Aserde%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%401:serde",
+          "depends-on:cargo%3Areflective-rust-server%3Alocal:cargo%3Aserde_json%3Aregistry%252Bhttps%253A%252F%252Fgithub.com%252Frust-lang%252Fcrates.io-index%401:serde_json"
+        ],
+        "kind": "add"
+      }
+    ]
+  },
+  "format": "projections.comparison",
+  "notices": [
+    "Both revisions were extracted with the working tree's definition of workspace-crates."
+  ],
+  "version": 0
+}
