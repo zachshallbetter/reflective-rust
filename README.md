@@ -51,6 +51,10 @@ The example reports the type name and layout along with each field's name, type,
 
 ### Workspace crates
 
+[![Reflective Rust workspace crates and their dependencies.](docs/diagrams/workspace-crates-dark.png)](docs/diagrams/workspace-crates-dark.png)
+
+Generated with [GitHub Next’s Projections](https://github.com/githubnext/projections) from [Cargo.toml](https://github.com/zachshallbetter/reflective-rust/blob/777309876b2ac65332957ec139bd63b8480143cc/Cargo.toml), [Cargo.lock](https://github.com/zachshallbetter/reflective-rust/blob/777309876b2ac65332957ec139bd63b8480143cc/Cargo.lock) at `77730987`. Refresh locally with `./docs/diagrams/refresh.sh <git-revision>` and update the source link to that revision.
+
 | Crate | Role |
 |---|---|
 | reflective-rust-protocol | RSP envelopes, descriptors, OSG, validation, access projection, JCS, identity, authentication |
