@@ -63,6 +63,17 @@ The example reports the type name and layout along with each field's name, type,
 | reflective-rust-server | Minimal read-only protocol discovery endpoint |
 | reflective-rust-cli | Minimal protocol discovery command |
 
+## Cargo workspace change
+
+The server crate joins the Cargo workspace and connects to the agent and CSG crates.
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="docs/diagrams/animated/still-dark.png">
+  <img alt="The server crate joins the Cargo workspace and connects to the agent and CSG crates." src="docs/diagrams/animated/change-dark.png">
+</picture>
+
+[Still image](docs/diagrams/animated/still-dark.png) · [Source comparison and replay](docs/diagrams/animated/README.md) · [GitHub Next’s Projections](https://github.com/githubnext/projections)
+
 ## Implementation status at a glance
 
 - **Implemented and tested:** opt-in type descriptors, versioned runtime envelopes, validation, canonical JSON and SHA-256 identity, optional Ed25519 authentication, access projection, and structured OSG descriptors.
