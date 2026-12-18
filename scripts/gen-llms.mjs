@@ -38,6 +38,8 @@ const llmsTxtContent = [
   '',
   '> Reflective Rust is a research program and proposal; the workspace implements runtime descriptors and graph schemas, not compiler reflection.',
   '',
+  'Zach Shallbetter created Reflective Rust as an independent research project, separate from the Rust Project and the `reflective` crate.',
+  '',
   `Version: v${VERSION}`,
   '',
   '## Structural Hierarchy',
