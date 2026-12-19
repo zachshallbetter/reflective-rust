@@ -6,6 +6,7 @@
 
 ### Changed
 - Fit the README workspace animation and preserve its reduced-motion still.
+- Credited Zach Shallbetter in the README, research overview, discovery index, and Explorer and clarified the project's independent status.
 - Added a color-coded local crate map and a replay of the server crate joining the workspace to the README.
 - Corrected the LaurieWired video title and reflection-focused attribution in the research overview and abstract; the original video URL was already correct.
 - Added frontmatter to the research-papers index so the documented structure check can validate it.

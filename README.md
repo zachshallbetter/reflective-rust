@@ -2,6 +2,8 @@
 
 **A research program and reference implementation for provenance-aware semantic reflection in Rust.** The repository separates language and compiler proposals from an executable workspace that implements portable runtime semantic contracts—without fabricating compiler reflection that stable Rust cannot provide.
 
+Zach Shallbetter created Reflective Rust as an independent research project, separate from the Rust Project and the `reflective` crate.
+
 [![Release](https://img.shields.io/github/v/release/zachshallbetter/reflective-rust?label=release&color=4da3ff)](https://github.com/zachshallbetter/reflective-rust/releases/latest)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23290715.svg)](https://doi.org/10.5281/zenodo.23290715)
 [![CI](https://github.com/zachshallbetter/reflective-rust/actions/workflows/ci.yml/badge.svg)](https://github.com/zachshallbetter/reflective-rust/actions/workflows/ci.yml)

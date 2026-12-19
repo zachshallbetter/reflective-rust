@@ -10,6 +10,8 @@ summary: "Research overview of the proposed Reflective Rust architecture and the
 
 # Reflective Rust
 
+Zach Shallbetter created Reflective Rust as an independent research project, separate from the Rust Project and the `reflective` crate.
+
 > **Research corpus and proposal, not a compiler implementation.** This documentation explores a proposed Rust reflection architecture and related runtime protocols. Many language/compiler facilities described here are future proposals, not stable Rust features or implemented workspace capabilities. For the verified implementation boundary, start with [Implementation Status](IMPLEMENTATION_STATUS.md) and the [root README](../README.md).
 
 > **Full Title:** *Reflective Rust: Semantic Reflection, Compiler Graphs, and Reflective Systems Architecture*  

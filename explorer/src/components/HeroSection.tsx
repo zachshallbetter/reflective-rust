@@ -74,6 +74,10 @@ export const HeroSection: React.FC = () => {
           Exploring a proposed Rust reflection architecture: compiler-owned semantic handles (<code className="text-cyan-400 font-mono font-bold">core::meta</code>), a Compiler Semantic Graph (CSG) exchange model, and opt-in runtime descriptors. Compiler reflection is not implemented here, and zero-cost behavior remains a goal to measure—not a guarantee.
         </motion.p>
 
+        <p className="mx-auto max-w-3xl text-sm text-slate-400">
+          Zach Shallbetter created Reflective Rust as an independent research project, separate from the Rust Project and the <code>reflective</code> crate.
+        </p>
+
         {/* Tactical Action Buttons */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
