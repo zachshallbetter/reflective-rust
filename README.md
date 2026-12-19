@@ -39,7 +39,7 @@ The example reports the type name and layout along with each field's name, type,
 
 The CLI and server are entry points. They depend on the same protocol and graph types the other crates use. Arrows point from a crate to its dependencies.
 
-[![Cargo workspace crates and their dependencies](docs/diagrams/workspace-crates/overview-dark.png)](docs/diagrams/workspace-crates/overview-dark.png)
+<a href="docs/diagrams/workspace-crates/overview-dark.png"><img width="720" src="docs/diagrams/workspace-crates/overview-dark.png" alt="Cargo workspace crates and their dependencies"></a>
 
 [Full crate names](#workspace-crates) · [Source revision and refresh command](docs/diagrams/workspace-crates/README.md) · [GitHub Next Projections](https://github.com/githubnext/projections).
 
@@ -47,8 +47,8 @@ The CLI and server are entry points. They depend on the same protocol and graph 
 <summary>See how the server joined the workspace</summary>
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="docs/diagrams/animated/still-dark.png">
-  <img alt="The server crate joins the workspace and depends on the agent and CSG crates." src="docs/diagrams/animated/change-dark.png">
+  <source media="(prefers-reduced-motion: reduce)" srcset="docs/diagrams/animated/still-dark-fitted.png">
+  <img alt="The server crate joins the workspace and depends on the agent and CSG crates." src="docs/diagrams/animated/change-dark-fitted.png">
 </picture>
 
 [Still image](docs/diagrams/animated/still-dark.png) · [Source and replay](docs/diagrams/animated/README.md).

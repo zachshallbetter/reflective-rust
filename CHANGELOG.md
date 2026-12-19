@@ -5,6 +5,7 @@
 > Historical note: older 1.x/0.x research-corpus entries below are legacy repository notes, not a reliable substitute for the published GitHub release list or current implementation status. Earlier claims about compiler reflection, cross-backend conformance, zero-cost behavior, and production services are superseded by [the verified implementation status](docs/IMPLEMENTATION_STATUS.md).
 
 ### Changed
+- Fit the README workspace animation and preserve its reduced-motion still.
 - Added a color-coded local crate map and a replay of the server crate joining the workspace to the README.
 - Corrected the LaurieWired video title and reflection-focused attribution in the research overview and abstract; the original video URL was already correct.
 - Added frontmatter to the research-papers index so the documented structure check can validate it.
